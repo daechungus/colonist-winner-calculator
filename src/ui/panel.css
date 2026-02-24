@@ -1,0 +1,104 @@
+#cwp-panel {
+  position: fixed;
+  top: 80px;
+  right: 12px;
+  width: 210px;
+  background: rgba(16, 17, 26, 0.93);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  color: #dde0ec;
+  z-index: 99999;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
+  user-select: none;
+  overflow: hidden;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────────── */
+
+.cwp-header {
+  padding: 8px 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: #8890aa;
+  cursor: move;
+  background: rgba(255, 255, 255, 0.035);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* ── Player list ─────────────────────────────────────────────────────────────── */
+
+.cwp-players {
+  padding: 10px 10px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cwp-waiting {
+  color: #555;
+  font-size: 11px;
+  text-align: center;
+  padding: 2px 0 4px;
+}
+
+/* Grid: [name 64px] [bar flex] [% 30px] [turns 30px] */
+.cwp-player {
+  display: grid;
+  grid-template-columns: 64px 1fr 30px 30px;
+  align-items: center;
+  column-gap: 5px;
+}
+
+.cwp-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 11px;
+  color: #c2c8de;
+}
+
+/* ── Probability bar ─────────────────────────────────────────────────────────── */
+
+.cwp-bar-track {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.cwp-bar {
+  height: 100%;
+  min-width: 3px;
+  background: linear-gradient(90deg, #3d8bff, #7c5fff);
+  border-radius: 3px;
+  transition: width 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ── Numeric annotations ────────────────────────────────────────────────────── */
+
+.cwp-pct {
+  text-align: right;
+  font-size: 11px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.cwp-turns {
+  text-align: right;
+  font-size: 10px;
+  color: #555;
+}
+
+/* ── Footer ─────────────────────────────────────────────────────────────────── */
+
+.cwp-footer {
+  padding: 5px 12px 7px;
+  font-size: 10px;
+  color: #444;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+}

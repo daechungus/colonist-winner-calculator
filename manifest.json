@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Colonist Win Probability",
+  "version": "0.1.0",
+  "description": "Real-time win probability panel for Colonist.io games.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://colonist.io/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://colonist.io/*"],
+      "js": ["dist/content.js"],
+      "css": ["dist/panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "dist/worker.js",
+    "type": "module"
+  }
+}
