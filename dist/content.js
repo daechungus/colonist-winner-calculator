@@ -321,6 +321,9 @@
   }
 
   // src/content/index.ts
+  var script = document.createElement("script");
+  script.src = chrome.runtime.getURL("dist/injected.js");
+  (document.head ?? document.documentElement).appendChild(script);
   initPanel();
   startWatcher(triggerCompute);
 })();

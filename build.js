@@ -25,8 +25,9 @@ const shared = {
 };
 
 const entries = [
-  { entryPoints: ['src/content/index.ts'], outfile: 'dist/content.js', format: 'iife' },
-  { entryPoints: ['src/worker/index.ts'],  outfile: 'dist/worker.js',  format: 'esm'  },
+  { entryPoints: ['src/content/index.ts'],          outfile: 'dist/content.js',   format: 'iife' },
+  { entryPoints: ['src/injected/diagnostic.ts'],    outfile: 'dist/injected.js',  format: 'iife' },
+  { entryPoints: ['src/worker/index.ts'],           outfile: 'dist/worker.js',    format: 'esm'  },
   {
     entryPoints: ['src/userscript/index.ts'],
     outfile: 'dist/colonist-win-prob.user.js',

@@ -10,7 +10,13 @@
       "matches": ["https://colonist.io/*"],
       "js": ["dist/content.js"],
       "css": ["dist/panel.css"],
-      "run_at": "document_idle"
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["dist/injected.js"],
+      "matches": ["https://colonist.io/*"]
     }
   ],
   "background": {
